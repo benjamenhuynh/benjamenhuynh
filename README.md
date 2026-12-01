@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @benjamenhuynh
-- 🌱 I currently work on Embedded Linux applications and have dabbled with Yocto environments. I also have worked with FPGA teams on Data Acquisition Systems. 
+- 🌱 I currently work on Embedded Linux applications. I also have worked with FPGA teams on Data Acquisition Systems. 
 - 💞️ I'm looking to learn more about Yocto environments and different FPGA algorithms.
 - 📫 How to reach me - email is benhuynh101@gmail.com
 
