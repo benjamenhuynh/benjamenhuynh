@@ -1,8 +1,7 @@
 - 👋 Hi, I’m @benjamenhuynh
-- 👀 I’m interested in Valorant, football, esports, chess.
-- 🌱 I’m currently learning algorithm design and analysis, computer networks, and electronics.
-- 💞️ I’m looking to collaborate on group projects that work on data and analytics.
-- 📫 How to reach me ...
+- 🌱 I currently work on Embedded Linux applications and have dabbled with Yocto environments. I also have worked with FPGA teams on Data Acquisition Systems. 
+- 💞️ I'm looking to learn more about Yocto environments and different FPGA algorithms.
+- 📫 How to reach me - email is benhuynh101@gmail.com
 
 <!---
 benjamenhuynh/benjamenhuynh is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
